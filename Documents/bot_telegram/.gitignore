@@ -1,0 +1,14 @@
+# Environments
+.venv/
+venv/
+ENV/
+
+# Byte-code
+__pycache__/
+*.pyc
+
+# Images
+*.jpeg
+
+# Env files
+.env
